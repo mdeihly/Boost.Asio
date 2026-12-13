@@ -1,0 +1,48 @@
+# CMake build directory
+build/
+
+# Installed executables
+bin/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+CTestTestfile.cmake
+install_manifest.txt
+
+# Clang-Tidy
+.clang-tidy-cache/
+clang-tidy-cache/
+*.yaml
+
+# Clangd
+.cache/
+
+# Compiled binaries and object files
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+*.dll
+*.exe
+*.out
+
+# Debug symbols
+*.dSYM/
+*.pdb
+*.ilk
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
